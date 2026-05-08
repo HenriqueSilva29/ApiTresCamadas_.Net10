@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../../../../../../../../Projetos/CSharp/Arquitetura/ApiTrasCamadas_NET10/src/Api/Api.csproj" Id="3c8db33d-83a3-425c-8859-8c6ceea3cad7" />
+  <Project Path="../../../../../../../../Projetos/CSharp/Arquitetura/ApiTrasCamadas_NET10/src/Business/Business.csproj" Id="b861f0d3-7b17-4193-aa4c-63385139f929" />
+  <Project Path="../../../../../../../../Projetos/CSharp/Arquitetura/ApiTrasCamadas_NET10/src/Data/Data.csproj" Id="32948222-05e7-4312-8494-21f918b17738" />
+</Solution>
